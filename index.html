@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 3</title>
+<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 3 (룻기 1~4장 · 사무엘상 1~31장)">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+         line-height: 1.6; background: #faf7f0; color: #2d2a24; }
+  main { max-width: 720px; margin: 0 auto; padding: 28px 18px 48px; }
+  h1 { font-size: 1.35rem; margin: 0 0 6px; }
+  p.lead { margin: 0 0 18px; color: #6b6355; font-size: .95rem; }
+  a.app { display: inline-block; margin-bottom: 22px; padding: 10px 16px; border-radius: 12px;
+          background: #3f6b4e; color: #fff; text-decoration: none; font-weight: 600; font-size: .95rem; }
+  h2 { font-size: 1.05rem; margin: 28px 0 10px; padding-bottom: 6px; border-bottom: 1px solid #e3dccd; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { background: #fff; border: 1px solid #e8e1d3; border-radius: 12px; padding: 10px 12px; margin-bottom: 8px; }
+  li .t { font-weight: 600; font-size: .95rem; }
+  li .s { color: #8a8170; font-size: .8rem; }
+  audio { width: 100%; margin-top: 6px; }
+  footer { margin-top: 30px; color: #8a8170; font-size: .8rem; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #1b1a17; color: #ece7db; }
+    li { background: #24221e; border-color: #38342d; }
+    p.lead, li .s, footer { color: #a59c8b; }
+    h2 { border-color: #38342d; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 3</h1>
+  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(룻기 1~4장 + 사무엘상 1~31장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-2/">오디오 저장소 2</a>에 있습니다.</p>
+  <a class="app" href="https://zusarang1925-sketch.github.io/warm-church-bible-2027/">따뜻한 말씀한끼 앱 열기</a>
+
+  <h2>룻기 1~4장</h2>
+  <ul id="rut"></ul>
+
+  <h2>사무엘상 1~31장</h2>
+  <ul id="sa1"></ul>
+
+  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 35장</footer>
+</main>
+<script>
+(function () {
+  var rut = [
+    [1, '3분 28초'], [2, '4분 0초'], [3, '2분 57초'], [4, '3분 16초']
+  ];
+  renderList('rut', '룻기', 'ruth', rut);
+  var sa1 = [
+    [1, '4분 11초'], [2, '6분 13초'], [3, '3분 8초'], [4, '3분 48초'], [5, '2분 1초'], [6, '3분 47초'], [7, '2분 41초'],
+    [8, '2분 41초'], [9, '5분 2초'], [10, '4분 20초'], [11, '2분 31초'], [12, '4분 25초'], [13, '3분 30초'],
+    [14, '8분 22초'], [15, '5분 22초'], [16, '3분 54초'], [17, '8분 32초'], [18, '4분 29초'], [19, '3분 53초'],
+    [20, '6분 44초'], [21, '2분 37초'], [22, '3분 57초'], [23, '4분 35초'], [24, '3분 22초'], [25, '7분 27초'],
+    [26, '4분 28초'], [27, '1분 58초'], [28, '4분 15초'], [29, '2분 17초'], [30, '4분 33초'], [31, '1분 52초']
+  ];
+  renderList('sa1', '사무엘상', '1samuel', sa1);
+  function renderList(id, name, slug, rows) {
+    var ul = document.getElementById(id);
+    rows.forEach(function (d) {
+      var n = ('0' + d[0]).slice(-2);
+      var li = document.createElement('li');
+      var t = document.createElement('div'); t.className = 't'; t.textContent = name + ' ' + d[0] + '장';
+      var s = document.createElement('div'); s.className = 's'; s.textContent = d[1] + ' · 48kbps mono 24kHz';
+      var a = document.createElement('audio'); a.controls = true; a.preload = 'none';
+      a.src = 'media/audio/' + slug + '-' + n + '.mp3';
+      li.appendChild(t); li.appendChild(s); li.appendChild(a); ul.appendChild(li);
+    });
+  }
+})();
+</script>
+</body>
+</html>
