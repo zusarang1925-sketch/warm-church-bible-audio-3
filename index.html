@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 3</title>
-<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 3 (룻기 1~4장 · 사무엘상 1~31장)">
+<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 3 (룻기 1~4장 · 사무엘상 1~31장 · 사무엘하 1~24장)">
 <style>
   :root { color-scheme: light dark; }
   * { box-sizing: border-box; }
@@ -33,7 +33,7 @@
 <body>
 <main>
   <h1>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 3</h1>
-  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(룻기 1~4장 + 사무엘상 1~31장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-2/">오디오 저장소 2</a>에 있습니다.</p>
+  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(룻기 1~4장 + 사무엘상 1~31장 + 사무엘하 1~24장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-2/">오디오 저장소 2</a>에 있습니다.</p>
   <a class="app" href="https://zusarang1925-sketch.github.io/warm-church-bible-2027/">따뜻한 말씀한끼 앱 열기</a>
 
   <h2>룻기 1~4장</h2>
@@ -42,7 +42,10 @@
   <h2>사무엘상 1~31장</h2>
   <ul id="sa1"></ul>
 
-  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 35장</footer>
+  <h2>사무엘하 1~24장</h2>
+  <ul id="sa2"></ul>
+
+  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 59장</footer>
 </main>
 <script>
 (function () {
@@ -58,6 +61,13 @@
     [26, '4분 28초'], [27, '1분 58초'], [28, '4분 15초'], [29, '2분 17초'], [30, '4분 33초'], [31, '1분 52초']
   ];
   renderList('sa1', '사무엘상', '1samuel', sa1);
+  var sa2 = [
+    [1, '3분 48초'], [2, '4분 51초'], [3, '6분 9초'], [4, '2분 16초'], [5, '3분 22초'], [6, '3분 23초'], [7, '4분 20초'],
+    [8, '2분 18초'], [9, '2분 6초'], [10, '3분 1초'], [11, '4분 10초'], [12, '5분 7초'], [13, '5분 55초'],
+    [14, '5분 32초'], [15, '5분 45초'], [16, '3분 56초'], [17, '5분 1초'], [18, '5분 48초'], [19, '7분 38초'],
+    [20, '4분 30초'], [21, '4분 6초'], [22, '5분 31초'], [23, '4분 57초'], [24, '4분 21초']
+  ];
+  renderList('sa2', '사무엘하', '2samuel', sa2);
   function renderList(id, name, slug, rows) {
     var ul = document.getElementById(id);
     rows.forEach(function (d) {
