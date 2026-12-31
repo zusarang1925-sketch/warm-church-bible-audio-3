@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 3</title>
-<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 3 (룻기 1~4장 · 사무엘상 1~31장 · 사무엘하 1~24장 · 열왕기상 1~22장 · 열왕기하 1~25장 · 역대상 1~29장 · 역대하 1~36장)">
+<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 3 (룻기 1~4장 · 사무엘상 1~31장 · 사무엘하 1~24장 · 열왕기상 1~22장 · 열왕기하 1~25장 · 역대상 1~29장 · 역대하 1~36장 · 에스라 1~10장 · 느헤미야 1~13장 · 에스더 1~10장)">
 <style>
   :root { color-scheme: light dark; }
   * { box-sizing: border-box; }
@@ -33,7 +33,7 @@
 <body>
 <main>
   <h1>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 3</h1>
-  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(룻기 1~4장 + 사무엘상 1~31장 + 사무엘하 1~24장 + 열왕기상 1~22장 + 열왕기하 1~25장 + 역대상 1~29장 + 역대하 1~36장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-2/">오디오 저장소 2</a>에 있습니다.</p>
+  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(룻기 1~4장 + 사무엘상 1~31장 + 사무엘하 1~24장 + 열왕기상 1~22장 + 열왕기하 1~25장 + 역대상 1~29장 + 역대하 1~36장 + 에스라 1~10장 + 느헤미야 1~13장 + 에스더 1~10장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-2/">오디오 저장소 2</a>에 있습니다.</p>
   <a class="app" href="https://zusarang1925-sketch.github.io/warm-church-bible-2027/">따뜻한 말씀한끼 앱 열기</a>
 
   <h2>룻기 1~4장</h2>
@@ -57,7 +57,16 @@
   <h2>역대하 1~36장</h2>
   <ul id="chr2"></ul>
 
-  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 171장</footer>
+  <h2>에스라 1~10장</h2>
+  <ul id="ezr"></ul>
+
+  <h2>느헤미야 1~13장</h2>
+  <ul id="neh"></ul>
+
+  <h2>에스더 1~10장</h2>
+  <ul id="est"></ul>
+
+  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 204장</footer>
 </main>
 <script>
 (function () {
@@ -111,6 +120,21 @@
     [32, '5분 24초'], [33, '3분 45초'], [34, '5분 41초'], [35, '4분 53초'], [36, '3분 45초']
   ];
   renderList('chr2', '역대하', '2chronicles', chr2);
+  var ezr = [
+    [1, '1분 55초'], [2, '5분 2초'], [3, '2분 35초'], [4, '4분 7초'], [5, '2분 54초'], [6, '3분 46초'], [7, '4분 25초'],
+    [8, '5분 9초'], [9, '3분 27초'], [10, '5분 24초']
+  ];
+  renderList('ezr', '에스라', 'ezra', ezr);
+  var neh = [
+    [1, '2분 3초'], [2, '3분 34초'], [3, '4분 50초'], [4, '3분 32초'], [5, '3분 10초'], [6, '3분 16초'], [7, '6분 2초'],
+    [8, '3분 38초'], [9, '7분 24초'], [10, '3분 51초'], [11, '4분 46초'], [12, '6분 2초'], [13, '5분 40초']
+  ];
+  renderList('neh', '느헤미야', 'nehemiah', neh);
+  var est = [
+    [1, '3분 42초'], [2, '3분 40초'], [3, '2분 35초'], [4, '2분 26초'], [5, '2분 19초'], [6, '2분 21초'], [7, '1분 59초'],
+    [8, '2분 57초'], [9, '4분 32초'], [10, '26초']
+  ];
+  renderList('est', '에스더', 'esther', est);
   function renderList(id, name, slug, rows) {
     var ul = document.getElementById(id);
     rows.forEach(function (d) {
