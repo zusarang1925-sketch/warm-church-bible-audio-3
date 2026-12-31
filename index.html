@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 3</title>
-<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 3 (룻기 1~4장 · 사무엘상 1~31장 · 사무엘하 1~24장 · 열왕기상 1~22장 · 열왕기하 1~25장 · 역대상 1~29장)">
+<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 3 (룻기 1~4장 · 사무엘상 1~31장 · 사무엘하 1~24장 · 열왕기상 1~22장 · 열왕기하 1~25장 · 역대상 1~29장 · 역대하 1~36장)">
 <style>
   :root { color-scheme: light dark; }
   * { box-sizing: border-box; }
@@ -33,7 +33,7 @@
 <body>
 <main>
   <h1>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 3</h1>
-  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(룻기 1~4장 + 사무엘상 1~31장 + 사무엘하 1~24장 + 열왕기상 1~22장 + 열왕기하 1~25장 + 역대상 1~29장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-2/">오디오 저장소 2</a>에 있습니다.</p>
+  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(룻기 1~4장 + 사무엘상 1~31장 + 사무엘하 1~24장 + 열왕기상 1~22장 + 열왕기하 1~25장 + 역대상 1~29장 + 역대하 1~36장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a> · <a href="https://zusarang1925-sketch.github.io/warm-church-bible-audio-2/">오디오 저장소 2</a>에 있습니다.</p>
   <a class="app" href="https://zusarang1925-sketch.github.io/warm-church-bible-2027/">따뜻한 말씀한끼 앱 열기</a>
 
   <h2>룻기 1~4장</h2>
@@ -54,7 +54,10 @@
   <h2>역대상 1~29장</h2>
   <ul id="chr1"></ul>
 
-  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 135장</footer>
+  <h2>역대하 1~36장</h2>
+  <ul id="chr2"></ul>
+
+  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 171장</footer>
 </main>
 <script>
 (function () {
@@ -99,6 +102,15 @@
     [26, '3분 51초'], [27, '4분 1초'], [28, '4분 4초'], [29, '4분 59초']
   ];
   renderList('chr1', '역대상', '1chronicles', chr1);
+  var chr2 = [
+    [1, '2분 36초'], [2, '3분 19초'], [3, '2분 10초'], [4, '3분 3초'], [5, '2분 23초'], [6, '7분 10초'], [7, '3분 35초'],
+    [8, '2분 32초'], [9, '4분 31초'], [10, '3분 9초'], [11, '3분 8초'], [12, '2분 28초'], [13, '3분 22초'],
+    [14, '2분 33초'], [15, '2분 43초'], [16, '2분 16초'], [17, '2분 35초'], [18, '5분 26초'], [19, '2분 5초'],
+    [20, '6분 17초'], [21, '3분 12초'], [22, '2분 24초'], [23, '3분 43초'], [24, '4분 41초'], [25, '4분 46초'],
+    [26, '3분 23초'], [27, '1분 13초'], [28, '4분 10초'], [29, '5분 21초'], [30, '4분 41초'], [31, '3분 36초'],
+    [32, '5분 24초'], [33, '3분 45초'], [34, '5분 41초'], [35, '4분 53초'], [36, '3분 45초']
+  ];
+  renderList('chr2', '역대하', '2chronicles', chr2);
   function renderList(id, name, slug, rows) {
     var ul = document.getElementById(id);
     rows.forEach(function (d) {
